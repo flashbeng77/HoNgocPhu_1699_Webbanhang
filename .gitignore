@@ -1,0 +1,22 @@
+# Composer
+/vendor/
+
+# Environment & Config nhạy cảm
+.env
+*.env
+
+# Upload files (ảnh người dùng upload)
+/uploads/*
+!/uploads/.gitkeep
+
+# Scratch scripts (chỉ dùng nội bộ)
+/scratch/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
